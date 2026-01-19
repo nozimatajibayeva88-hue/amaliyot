@@ -119,7 +119,7 @@ class Course(ABC):
         pass
 
 class OnlineCourse(Course):
-    def __init__(self,course_name, duration, students, teacher, platform)
+    def __init__(self,course_name, duration, students, teacher, platform):
         super().__init__(course_name, duration, students, teacher)
+        self.p = platform
 
-        
